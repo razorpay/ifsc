@@ -1,14 +1,16 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    httparty (0.20.0)
-      mime-types (~> 3.0)
+    bigdecimal (4.1.4)
+    csv (3.3.7)
+    httparty (0.25.1)
+      csv
+      mini_mime (>= 1.0.0)
       multi_xml (>= 0.5.2)
-    mime-types (3.4.1)
-      mime-types-data (~> 3.2015)
-    mime-types-data (3.2022.0105)
+    mini_mime (1.1.5)
     mini_portile2 (2.8.0)
-    multi_xml (0.6.0)
+    multi_xml (0.9.1)
+      bigdecimal (>= 3.1, < 5)
     nokogiri (1.13.9)
       mini_portile2 (~> 2.8.0)
       racc (~> 1.4)
