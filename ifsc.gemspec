@@ -3,7 +3,7 @@ $LOAD_PATH.unshift(lib) unless $LOAD_PATH.include?(lib)
 
 Gem::Specification.new do |s|
   s.name        = 'ifsc'
-  s.version     = '2.0.62'
+  s.version     = '2.0.63'
   s.date        = '2022-10-28'
   s.summary     = 'IFSC code database to help you validate IFSC codes'
   s.description = 'A simple gem by @razorpay to help you validate your IFSC codes. IFSC codes are bank codes within India'
@@ -17,7 +17,7 @@ Gem::Specification.new do |s|
   s.homepage = 'https://ifsc.razorpay.com'
   s.license = 'MIT'
 
-  s.add_runtime_dependency 'httparty', '~> 0.16'
+  s.add_runtime_dependency 'httparty', '~> 0.24'
 
   s.add_development_dependency 'rake', '~> 13.0'
   s.add_development_dependency 'rspec', '~> 3.8'

@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file. The format 
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [UNRELEASED][unreleased]
+## [2.0.63][2.0.63]
+### Security
+- Ruby: fix SSRF in `IFSC.find`/`IFSC#get` (CVE-2026-110222). Malformed codes are rejected before any request, requests are pinned to the API host and the code is URL-encoded.
+- Ruby: non-JSON API responses raise `ServerError` without the response body.
+- Ruby: requires `httparty >= 0.24`.
+
+## [UNRELEASED][unreleased]
 ## [2.0.62][2.0.62]
 ### Changed
 - Metadata updates

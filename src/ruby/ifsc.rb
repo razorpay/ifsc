@@ -1,3 +1,4 @@
+require 'erb'
 require 'json'
 require 'httparty'
 
@@ -10,6 +11,7 @@ module Razorpay
     # Primary class for handling IFSC Codes
     class IFSC
       API = 'https://ifsc.razorpay.com/'.freeze
+      FORMAT = /\A[A-Za-z]{4}0[A-Za-z0-9]{6}\z/.freeze
 
       attr_reader :bank, :ifsc, :branch, :address, :contact, :city, :district, :state, :centre, :micr, :imps, :rtgs, :upi, :neft, :swift
 
@@ -52,10 +54,13 @@ module Razorpay
 
       def api_data
         @api_data ||= begin
-          response = HTTParty.get(URI.join(API, ifsc))
+          raise InvalidCodeError, 'Malformed IFSC' unless FORMAT.match?(ifsc.to_s)
+          response = HTTParty.get("/#{ERB::Util.url_encode(ifsc.to_s)}", base_uri: API)
           raise InvalidCodeError, 'IFSC API returned 404' if response.code == 404
           JSON.parse(response.body)
         end
+      rescue JSON::ParserError
+        raise ServerError, 'IFSC API returned invalid JSON'
       rescue HTTParty::Error, SocketError => e
         raise ServerError, e.message
       end
