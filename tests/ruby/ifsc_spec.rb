@@ -44,6 +44,31 @@ describe Razorpay::IFSC::IFSC do
     end
   end
 
+  describe 'request host' do
+    it 'should stay on the API host' do
+      expect(HTTParty).to receive(:get) do |path, options|
+        uri = HTTParty::Request.new(Net::HTTP::Get, path, options).uri
+        expect(uri.to_s).to eq "#{described_class::API}#{mocked_response['IFSC']}"
+        double(code: 200, body: '{}')
+      end
+      code.get
+    end
+
+    ['//example.com/', 'https://example.com/', '@example.com/', '?x=1', '../x', 'HDFC 0', "HDFC0CAGSBK\n//example.com", nil].each do |input|
+      it "should not make a request for #{input.inspect}" do
+        expect(HTTParty).not_to receive(:get)
+        expect { described_class.new(input).get }.to raise_error(Razorpay::IFSC::InvalidCodeError)
+      end
+    end
+  end
+
+  describe 'non-JSON response' do
+    it 'should raise ServerError without the response body' do
+      allow(HTTParty).to receive(:get).and_return(double(code: 200, body: '<html>secret</html>'))
+      expect { code.get }.to raise_error(Razorpay::IFSC::ServerError, 'IFSC API returned invalid JSON')
+    end
+  end
+
   describe '.get_bank_name' do
     before do
       allow(code).to receive(:api_data).and_return(mocked_response)
