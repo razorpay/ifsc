@@ -4,6 +4,7 @@
 
 module.exports = Object.freeze({ 
   AACX: 'AACX',
+  AANB: 'AANB',
   ABBL: 'ABBL',
   ABCX: 'ABCX',
   ABDX: 'ABDX',
@@ -645,6 +646,7 @@ module.exports = Object.freeze({
   KMCX: 'KMCX',
   KMNX: 'KMNX',
   KMSX: 'KMSX',
+  KNBL: 'KNBL',
   KNBX: 'KNBX',
   KNCX: 'KNCX',
   KNNX: 'KNNX',
@@ -851,6 +853,7 @@ module.exports = Object.freeze({
   NDGX: 'NDGX',
   NDIX: 'NDIX',
   NDOX: 'NDOX',
+  NDVS: 'NDVS',
   NESF: 'NESF',
   NEYX: 'NEYX',
   NGBX: 'NGBX',
@@ -1331,6 +1334,7 @@ module.exports = Object.freeze({
   TNCX: 'TNCX',
   TNDC: 'TNDC',
   TNEX: 'TNEX',
+  TNGB: 'TNGB',
   TNHX: 'TNHX',
   TNIX: 'TNIX',
   TNKX: 'TNKX',

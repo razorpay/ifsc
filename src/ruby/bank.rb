@@ -6,6 +6,7 @@ module Razorpay
   module IFSC
     module Bank
       AACX = :AACX
+      AANB = :AANB
       ABBL = :ABBL
       ABCX = :ABCX
       ABDX = :ABDX
@@ -647,6 +648,7 @@ module Razorpay
       KMCX = :KMCX
       KMNX = :KMNX
       KMSX = :KMSX
+      KNBL = :KNBL
       KNBX = :KNBX
       KNCX = :KNCX
       KNNX = :KNNX
@@ -853,6 +855,7 @@ module Razorpay
       NDGX = :NDGX
       NDIX = :NDIX
       NDOX = :NDOX
+      NDVS = :NDVS
       NESF = :NESF
       NEYX = :NEYX
       NGBX = :NGBX
@@ -1333,6 +1336,7 @@ module Razorpay
       TNCX = :TNCX
       TNDC = :TNDC
       TNEX = :TNEX
+      TNGB = :TNGB
       TNHX = :TNHX
       TNIX = :TNIX
       TNKX = :TNKX

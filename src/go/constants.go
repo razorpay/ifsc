@@ -6,6 +6,7 @@ package ifsc
 
 const (
         AACX = "AACX"
+        AANB = "AANB"
         ABBL = "ABBL"
         ABCX = "ABCX"
         ABDX = "ABDX"
@@ -647,6 +648,7 @@ const (
         KMCX = "KMCX"
         KMNX = "KMNX"
         KMSX = "KMSX"
+        KNBL = "KNBL"
         KNBX = "KNBX"
         KNCX = "KNCX"
         KNNX = "KNNX"
@@ -853,6 +855,7 @@ const (
         NDGX = "NDGX"
         NDIX = "NDIX"
         NDOX = "NDOX"
+        NDVS = "NDVS"
         NESF = "NESF"
         NEYX = "NEYX"
         NGBX = "NGBX"
@@ -1333,6 +1336,7 @@ const (
         TNCX = "TNCX"
         TNDC = "TNDC"
         TNEX = "TNEX"
+        TNGB = "TNGB"
         TNHX = "TNHX"
         TNIX = "TNIX"
         TNKX = "TNKX"
@@ -1520,6 +1524,7 @@ const (
 
 var bankCodes = map[string]bool{ 
         "AACX" : true, 
+        "AANB" : true, 
         "ABBL" : true, 
         "ABCX" : true, 
         "ABDX" : true, 
@@ -2161,6 +2166,7 @@ var bankCodes = map[string]bool{
         "KMCX" : true, 
         "KMNX" : true, 
         "KMSX" : true, 
+        "KNBL" : true, 
         "KNBX" : true, 
         "KNCX" : true, 
         "KNNX" : true, 
@@ -2367,6 +2373,7 @@ var bankCodes = map[string]bool{
         "NDGX" : true, 
         "NDIX" : true, 
         "NDOX" : true, 
+        "NDVS" : true, 
         "NESF" : true, 
         "NEYX" : true, 
         "NGBX" : true, 
@@ -2847,6 +2854,7 @@ var bankCodes = map[string]bool{
         "TNCX" : true, 
         "TNDC" : true, 
         "TNEX" : true, 
+        "TNGB" : true, 
         "TNHX" : true, 
         "TNIX" : true, 
         "TNKX" : true, 
