@@ -1,5 +1,7 @@
 on: push
 name: Tests
+permissions:
+  contents: read
 jobs:
   node:
     strategy:
